@@ -1,7 +1,7 @@
 {
-  "name": "your-skill-name",
+  "name": "skill-creator",
   "version": "1.0.0",
-  "package": "@your-org/your-skill-name",
+  "package": "@raohai/skill-creator",
   "files": {
     "reference.md": "reference.md",
     "examples.md": "examples.md",

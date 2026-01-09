@@ -1,7 +1,7 @@
 {
-  "name": "@your-org/your-skill-name",
+  "name": "@raohai/skill-creator",
   "version": "1.0.0",
-  "description": "YOUR SKILL DESCRIPTION - Brief description of what this skill does",
+  "description": "A meta skill that helps you create new Claude Code skills using the agent-skill-npm-boilerplate template",
   "main": "index.js",
   "scripts": {
     "postinstall": "node install-skill.js",
@@ -24,18 +24,21 @@
     "ai-assistant",
     "agent-skill",
     "claude",
-    "YOUR-KEYWORDS-HERE"
+    "skill-creator",
+    "meta-skill",
+    "boilerplate",
+    "generator"
   ],
-  "author": "YOUR NAME <your.email@example.com>",
+  "author": "RaoHai <raohai@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git"
+    "url": "https://github.com/RaoHai/agent-skill-npm-skill.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR-USERNAME/YOUR-REPO-NAME/issues"
+    "url": "https://github.com/RaoHai/agent-skill-npm-skill/issues"
   },
-  "homepage": "https://github.com/YOUR-USERNAME/YOUR-REPO-NAME#readme",
+  "homepage": "https://github.com/RaoHai/agent-skill-npm-skill#readme",
   "engines": {
     "node": ">=14.0.0"
   }
